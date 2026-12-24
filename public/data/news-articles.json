@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "VayuScope Multi-Source Environmental & Science Feeds",
   "feedWebsiteUrl": "https://news.google.com/",
-  "fetchedAtIso": "2026-12-24T05:51:22.777Z",
+  "fetchedAtIso": "2026-12-24T13:22:26.529Z",
   "articleCount": 60,
   "historyCount": 60,
   "sourceMode": "static-json",
@@ -12,8 +12,8 @@
       "name": "Google News — India Air Quality",
       "format": "rss",
       "fetched": 6,
-      "added": 5,
-      "duplicatesSkipped": 1,
+      "added": 1,
+      "duplicatesSkipped": 5,
       "status": "ok"
     },
     {
@@ -40,7 +40,7 @@
       "format": "rss",
       "fetched": 3,
       "added": 0,
-      "duplicatesSkipped": 3,
+      "duplicatesSkipped": 1,
       "status": "ok"
     },
     {
@@ -55,6 +55,26 @@
   ],
   "articles": [
     {
+      "id": "title:delhi on red alert for dense fog aqi hits 372 as 25 stations record severe pollution",
+      "title": "Delhi on red alert for dense fog; AQI hits 372 as 25 stations record severe pollution - CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkhrRjMzY1JvX2daSUtjVm14a2dEUEV2SFpXQlFkTDV5ZXEyQzUzZGlzLVFJZmVQSUZPa3A0NEpsWDRlNzRJOXZnVzA5dzRxUk9FVnR6MWRzTVBLWEJvTEtfY0lOR0FjcUM4NzFxbmYxbU91RmtMMUpoSWttWlJxQjRPUkpfLW9IN1ZSeW0wVFNLbWRjYXl0ckpDQ0lwSEZsQlR1Q1g3bGVsY1hrR0tCU041eHNVUVhkUmQ2cHc2bVRJYTNvd2t3?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 05:44:50 GMT",
+      "source": "CNBC TV18",
+      "feedId": "google-news-india-aqi",
+      "feedFormat": "rss",
+      "topic": "Air Quality",
+      "description": "Delhi on red alert for dense fog; AQI hits 372 as 25 stations record severe pollution CNBC TV18",
+      "collectedAtIso": "2026-12-24T13:22:27.084Z",
+      "lastSeenAtIso": "2026-12-24T13:22:26.529Z",
+      "contentHash": "eb8cccbb8c260178",
+      "summary": "Delhi on red alert for dense fog; AQI hits 372 as 25 stations record severe pollution CNBC TV18",
+      "summarySource": "original",
+      "readingLevelsSource": "unavailable",
+      "verificationStatus": "not_checked",
+      "needsVerification": false,
+      "verificationNotes": []
+    },
+    {
       "id": "title:delhi aqi at 370 23 stations record severe air quality amid dense fog",
       "title": "Delhi AQI at 370, 23 stations record 'severe' air quality amid dense fog - Business Standard",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOUozenliNFc3MS1tWkZ0S2dPN2FoWm1URUgxTXFidlF5OV9ZZ00xYmlhTlpkU00ya1djNjlQTTNSWFZwT29mZWdCaklNZndWal9scTVIRTV0R3FMQVY3ZDU3UjduXzQ1bzMzN1hydmhaVzN1OHo2cHlmVnlQYmNIellpNWZlN25ybTl3T0NhbXpPUUl0S3JnU05Kc0N6WlFVUUNpb1BMRy1qVXhuSmNsUXcxa1FVVFRYY3NNeGV5SmtKS3Y5UEFudzFxaDRkQlXSAdQBQVVfeXFMTjUybFJ4T1luNktrQjBNMG5LVjdRWGJRNFRvTnJMWnBTTE55Y1Z3RF9ZOHVuVzNwYUhOZmFRSVlRUVNRY1ZsNDVzeGY0eXh6dTllQS1CblBwalZkZ2dLRHhHOHNpNjRGYk1hSFc5aXpoY29ieWdrbDFKY254SmRJVUVUWG80WHUzR1E2cUtjdzZoUU53ZUVCdzljYjdqSmc3ckktWVhUYWxzbzR5d1JCUVdWazJvRE13ZGFtVmQ5bWxtb0xTWHVnRjBPU0VUcmpabGNoV0U?oc=5",
@@ -65,14 +85,22 @@
       "topic": "Air Quality",
       "description": "Delhi AQI at 370, 23 stations record 'severe' air quality amid dense fog Business Standard",
       "collectedAtIso": "2026-12-24T05:51:23.296Z",
-      "lastSeenAtIso": "2026-12-24T05:51:22.777Z",
+      "lastSeenAtIso": "2026-12-24T13:22:26.529Z",
       "contentHash": "8052abf01fe05bc9",
-      "summary": "Delhi AQI at 370, 23 stations record 'severe' air quality amid dense fog Business Standard",
-      "summarySource": "original",
-      "readingLevelsSource": "unavailable",
-      "verificationStatus": "not_checked",
-      "needsVerification": false,
-      "verificationNotes": []
+      "summary": "Delhi's Air Quality Index (AQI) was reported at 370 amid dense fog. According to Business Standard, 23 monitoring stations recorded 'severe' air quality.",
+      "summarySource": "gemini",
+      "readingLevelsSource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Advanced level mentions unverified name(s): Delhi's."
+      ],
+      "readingLevels": {
+        "simple": "The air in Delhi is very dirty right now. There is also thick fog. The air quality number is 370. 23 places that check the air said it is 'severe'.",
+        "intermediate": "Delhi reported an Air Quality Index (AQI) of 370 during dense fog, according to Business Standard. AQI is a measure used to show how clean or polluted the air is. Out of the monitoring locations, 23 stations recorded air quality in the 'severe' category.",
+        "advanced": "On December 24, 2026, Business Standard reported that Delhi's Air Quality Index (AQI) reached 370 amid dense fog conditions. Concurrently, 23 individual air quality monitoring stations across the region recorded readings categorized as 'severe.' The source text does not provide further breakdown of specific pollutant concentrations, station locations, or meteorological causes beyond the reported dense fog."
+      },
+      "summarizedAtIso": "2026-12-24T13:22:35.163Z"
     },
     {
       "id": "title:dense fog blankets delhi as air quality remains very poor igi airport warns of flight disruptions",
@@ -105,7 +133,7 @@
       "topic": "Air Quality",
       "description": "Dense Fog Disrupts Delhi Flights, Trains; AQI Hits 367 Deccan Chronicle",
       "collectedAtIso": "2026-12-24T05:51:23.296Z",
-      "lastSeenAtIso": "2026-12-24T05:51:22.777Z",
+      "lastSeenAtIso": "2026-12-24T13:22:26.529Z",
       "contentHash": "c2d4849fb83a5edc",
       "summary": "Dense Fog Disrupts Delhi Flights, Trains; AQI Hits 367 Deccan Chronicle",
       "summarySource": "original",
@@ -125,14 +153,20 @@
       "topic": "Air Quality",
       "description": "Delhi Chokes Under Toxic Smog as AQI Crosses 400 in Multiple Areas Dynamite News",
       "collectedAtIso": "2026-12-24T05:51:23.296Z",
-      "lastSeenAtIso": "2026-12-24T05:51:22.777Z",
+      "lastSeenAtIso": "2026-12-24T13:22:26.529Z",
       "contentHash": "6d2d39831ec3dad8",
-      "summary": "Delhi Chokes Under Toxic Smog as AQI Crosses 400 in Multiple Areas Dynamite News",
-      "summarySource": "original",
-      "readingLevelsSource": "unavailable",
-      "verificationStatus": "not_checked",
+      "summary": "According to Dynamite News on December 24, 2026, Delhi is choking under toxic smog. The report states that the Air Quality Index (AQI) has crossed 400 in multiple areas of the city.",
+      "summarySource": "gemini",
+      "readingLevelsSource": "gemini",
+      "verificationStatus": "supported",
       "needsVerification": false,
-      "verificationNotes": []
+      "verificationNotes": [],
+      "readingLevels": {
+        "simple": "Delhi has very bad and dirty air called toxic smog. A number that measures air quality, called AQI, went above 400 in many parts of the city. Dynamite News reported this on December 24, 2026.",
+        "intermediate": "Dynamite News reported on December 24, 2026, that Delhi is experiencing toxic smog, a type of severe air pollution. In multiple areas of the city, the Air Quality Index (AQI)—a standard measure used to report how polluted the air is—has crossed 400. The provided report does not include specific details about the causes, exact locations, or health advisories.",
+        "advanced": "As reported by Dynamite News on December 24, 2026, Delhi is currently affected by toxic smog, with the Air Quality Index (AQI) exceeding 400 across multiple areas. The AQI is a quantitative metric used to indicate the level of air pollution, though the source text provides no specific pollutant concentrations, meteorological drivers, or exact monitoring station locations. No further data, recommendations, or conclusions are present in the provided article content."
+      },
+      "summarizedAtIso": "2026-12-24T13:23:21.831Z"
     },
     {
       "id": "title:delhi aqi jumps to 367 on christmas eve 10 areas in severe zone as dense fog triggers airport advisory",
@@ -145,14 +179,22 @@
       "topic": "Air Quality",
       "description": "Delhi AQI jumps to 367 on Christmas Eve, 10 areas in ‘severe’ zone as dense fog triggers airport advisory Open Magazine",
       "collectedAtIso": "2026-12-24T05:51:23.296Z",
-      "lastSeenAtIso": "2026-12-24T05:51:22.777Z",
+      "lastSeenAtIso": "2026-12-24T13:22:26.529Z",
       "contentHash": "8850448fa67074a0",
-      "summary": "Delhi AQI jumps to 367 on Christmas Eve, 10 areas in ‘severe’ zone as dense fog triggers airport advisory Open Magazine",
-      "summarySource": "original",
-      "readingLevelsSource": "unavailable",
-      "verificationStatus": "not_checked",
-      "needsVerification": false,
-      "verificationNotes": []
+      "summary": "Delhi's Air Quality Index (AQI) increased to 367 on Christmas Eve, with 10 areas placed in the 'severe' zone. At the same time, dense fog in the city triggered an airport advisory.",
+      "summarySource": "gemini",
+      "readingLevelsSource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Intermediate level mentions unverified name(s): Delhi's."
+      ],
+      "readingLevels": {
+        "simple": "The air quality in Delhi got worse on Christmas Eve, reaching a score of 367. Ten parts of the city are in the 'severe' zone, which means the air is very dirty. There is also thick fog, so the airport put out a warning for travelers.",
+        "intermediate": "On Christmas Eve, Delhi's Air Quality Index (AQI)—a scale used to measure how polluted the air is—rose to 367. Ten specific areas within the city reached the 'severe' pollution category. Alongside the worsening air quality, dense fog reduced visibility and prompted an airport advisory.",
+        "advanced": "According to the report, Delhi experienced a deterioration in air quality on Christmas Eve, with the overall Air Quality Index (AQI) rising to 367. Within the city, 10 areas specifically entered the 'severe' classification zone. Concurrently, the presence of dense fog led authorities to issue an airport advisory."
+      },
+      "summarizedAtIso": "2026-12-24T13:23:16.854Z"
     },
     {
       "id": "title:rock added to farm fields can remove co from atmosphere without becoming a source",
@@ -165,7 +207,7 @@
       "topic": "Science Research",
       "description": "One way to remove carbon dioxide (CO2), the primary greenhouse gas emitted from human activities, from the atmosphere comes from an unusual source: farmers growing crops. Using a practice called enhanced rock weathering, farmers can balance soil acidity and replenish soil nutrients by spreading crushed limestone or silicate rocks like basalt on fields. The rocks consume atmospheric CO2 as they break down.",
       "collectedAtIso": "2026-12-23T23:58:25.095Z",
-      "lastSeenAtIso": "2026-12-24T05:51:22.777Z",
+      "lastSeenAtIso": "2026-12-24T13:22:26.529Z",
       "contentHash": "088a7a2b6fbe4252",
       "summary": "One way to remove carbon dioxide (CO2), the primary greenhouse gas emitted from human activities, from the atmosphere comes from an unusual source: farmers growing crops. Using a practice called enhanced rock weathering, farmers can balance soil acidity and replenish soil nutrients by spreading crushed limestone or silicate rocks like basalt on fields. The rocks consume atmospheric CO2 as they break down.",
       "summarySource": "original",
@@ -357,7 +399,7 @@
       "topic": "Environment & Climate",
       "description": "The direction was based on a petition by Rizaul Haque, an advocate working to strengthen the legal capacity of frontline forest personnel in handling wildlife crime cases across the State",
       "collectedAtIso": "2026-12-23T12:09:52.792Z",
-      "lastSeenAtIso": "2026-12-24T05:51:22.777Z",
+      "lastSeenAtIso": "2026-12-24T13:22:26.529Z",
       "contentHash": "cae94d2c29ed131e",
       "summary": "The Gauhati High Court has sought a response from Assam regarding wildlife justice and pangolin conservation. This direction was issued based on a petition by advocate Rizaul Haque, who works to strengthen the legal capacity of frontline forest personnel in handling wildlife crime cases across the State.",
       "summarySource": "gemini",
@@ -385,7 +427,7 @@
       "topic": "Environment & Climate",
       "description": "GFD-22 has been caught. We visit Gudalur, its former home, to explore the complex landscape where forests, plantations, and human settlements intersect, to understand why the tiger ended up in a cage far from the forests it once roamed",
       "collectedAtIso": "2026-12-23T12:09:52.792Z",
-      "lastSeenAtIso": "2026-12-24T05:51:22.777Z",
+      "lastSeenAtIso": "2026-12-24T13:22:26.529Z",
       "contentHash": "47107f2596b2ea69",
       "summary": "The tiger GFD-22 has been caught and placed in a cage in Vandalur, far from the forests it once roamed. An exploration of its former home in Gudalur examines the complex landscape where forests, plantations, and human settlements intersect to understand how this happened.",
       "summarySource": "gemini",
@@ -431,7 +473,7 @@
       "topic": "Environment & Climate",
       "description": "The study published in ‘Journal of Vertebrate Paleontology’ says ‘Gokakelys eos’ most likely lived during a time of extraordinary geological upheaval about 66 million years ago",
       "collectedAtIso": "2026-12-23T12:09:52.792Z",
-      "lastSeenAtIso": "2026-12-24T05:51:22.777Z",
+      "lastSeenAtIso": "2026-12-24T13:22:26.529Z",
       "contentHash": "fdde23e8f094f4d7",
       "summary": "Scientists say the discovery of an ancient turtle species in Gokak in Belagavi was a 'lucky accident'. A study in the 'Journal of Vertebrate Paleontology' states that 'Gokakelys eos' most likely lived during a period of extraordinary geological upheaval about 66 million years ago.",
       "summarySource": "gemini",
@@ -774,7 +816,7 @@
       "topic": "Environment & Climate",
       "description": "Climate change is forecast to drive a fifth global mass coral bleaching event between December 2026 and May 2027; while several regions worldwide are already grappling with the consequences of the record-breaking El Niño, Indian waters are just beginning to experience it themselves",
       "collectedAtIso": "2026-12-23T04:59:52.991Z",
-      "lastSeenAtIso": "2026-12-24T05:51:22.777Z",
+      "lastSeenAtIso": "2026-12-24T13:22:26.529Z",
       "contentHash": "7adf55a05729fe83",
       "summary": "Divers from Kutch to the Andamans are joining a survey of corals during a record-breaking El Niño. Climate change is forecast to cause a fifth global mass coral bleaching event between December 2026 and May 2027, with Indian waters just beginning to experience the El Niño's effects.",
       "summarySource": "gemini",
@@ -1234,7 +1276,7 @@
       "description": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use. The post NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel appeared first on NASA Science .",
       "fullContent": "Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the Moon until about 2040. Thanks to innovative engineering that turned a challenge into an opportunity, LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver known as a “momentum unload.” The maneuver previously accounted for most of the spacecraft’s fuel use. Dec. 17 marked one year since LRO last used fuel for this task. The orbiter still used fuel twice in the last year — a mere tablespoon’s worth each time — to move the spacecraft to a less shaded part of its orbit to preserve power during lunar eclipses. “The team has fundamentally changed the way we fly the spacecraft over the last few years, using LRO in innovative ways to keep this long-running mission making discoveries and doing important reconnaissance work for NASA and its partners as they prepare to return astronauts to the Moon,” said Brent Garry , LRO project scientist at NASA’s Goddard Space Flight Center in Greenbelt, Maryland. This graph shows LRO’s remaining fuel since 2012 and two projections for the future. The solid blue line shows the spacecraft’s fuel supply declining over time, much of it historically consumed by thruster-fired “momentum unloads” performed about every 18 days to manage LRO’s reaction wheels. In the past year, LRO has used zero fuel to manage reaction wheel momentum, as engineers instead regularly reoriented LRO so that forces from sunlight and the Moon’s gravity helped manage the wheels instead of thruster burns. The dotted green line projects the fuel supply lasting to about 2040 if LRO continues without propulsive momentum unloads; the red line shows a projection that assumes the original momentum-unload strategy that required thruster burns. The orbiter still fires thrusters occasionally to move the spacecraft to a less-shaded part of its orbit to preserve power during lunar eclipses, though that maneuver uses a mere tablespoon’s worth of fuel. NASA/Michael Mesarch To understand how the team accomplished this, it helps to understand LRO’s four reaction wheels, which help control the spacecraft’s pointing. A momentum unload helps manage the spin speed of those wheels. Each weighing 30 pounds and measuring 18 inches across, the wheels are tucked inside the spacecraft, where electric motors powered by LRO’s solar panels keep them spinning. As uneven gravity and the pressure from sunlight constantly try to twist the spacecraft away from its desired pointing direction, the wheels spin in the opposite direction to counteract these forces. Imagine trying to unscrew a jar lid with one hand while your other hand pushes the jar the opposite way. In the past, as the wheels spun faster and faster in a constant tug-of-war with nature, engineers had to fire LRO’s thrusters to give the spacecraft a little push before the wheels got too close to their top speed. This h",
       "collectedAtIso": "2026-12-21T21:28:49.191Z",
-      "lastSeenAtIso": "2026-12-24T05:51:22.777Z",
+      "lastSeenAtIso": "2026-12-24T13:22:26.529Z",
       "contentHash": "7f231554702779e9",
       "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use. The post NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel appeared first on NASA Science .",
       "summarySource": "original",
@@ -1350,7 +1392,7 @@
       "topic": "Air Quality",
       "description": "Delhi's air quality 'very poor' with 359 AQI, likely to turn 'severe' by Wednesday The Hindu",
       "collectedAtIso": "2026-12-21T21:28:48.259Z",
-      "lastSeenAtIso": "2026-12-23T23:58:24.123Z",
+      "lastSeenAtIso": "2026-12-24T13:22:26.529Z",
       "contentHash": "ae148155ac5d8ba6",
       "summary": "Delhi's air quality is currently categorized as 'very poor' with an Air Quality Index (AQI) of 359, according to a report by The Hindu. The air quality is expected to deteriorate further and likely reach the 'severe' category by Wednesday.",
       "summarySource": "gemini",
@@ -1466,32 +1508,6 @@
       "needsVerification": false,
       "verificationNotes": [],
       "summarizedAtIso": "2026-12-21T12:40:26.197Z"
-    },
-    {
-      "id": "title:one of the biggest ozone holes in nearly 50 years has formed over antarctica",
-      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-      "pubDate": "Mon, 21 Dec 2026 05:18:40 EST",
-      "source": "ScienceDaily — Air Pollution",
-      "feedId": "sciencedaily-air-pollution",
-      "feedFormat": "rss",
-      "topic": "Science Research",
-      "description": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
-      "collectedAtIso": "2026-12-21T21:28:48.581Z",
-      "lastSeenAtIso": "2026-12-24T05:51:22.777Z",
-      "contentHash": "94c46539f2b9e7c7",
-      "summary": "Antarctica's ozone hole has grown to one of its largest sizes in nearly 50 years due to an unusually powerful and persistent polar vortex. Despite this expansion, satellite observations show that the ozone layer's long-term recovery remains on track.",
-      "summarySource": "gemini",
-      "readingLevels": {
-        "simple": "A very big ozone hole has formed over Antarctica. It is one of the biggest in almost 50 years. A strong polar vortex caused it to grow so large. Still, satellites show that the ozone layer is getting better over time.",
-        "intermediate": "The ozone hole over Antarctica has expanded to one of its largest sizes in nearly half a century. This growth was caused by an unusually strong and lasting polar vortex, which is a large area of cold air swirling around the pole. Even with this large hole, satellite observations indicate that the long-term recovery of the ozone layer is still on track.",
-        "advanced": "Antarctica's ozone hole has ballooned to one of its largest sizes in nearly 50 years, a phenomenon driven by an unusually powerful and persistent polar vortex. Despite the significant scale of this event, satellite observations provide reassuring findings regarding atmospheric trends. The data confirm that the ozone layer's long-term recovery remains on track."
-      },
-      "readingLevelsSource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-21T21:31:57.018Z"
     }
   ]
 }
