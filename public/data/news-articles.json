@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "VayuScope Multi-Source Environmental & Science Feeds",
   "feedWebsiteUrl": "https://news.google.com/",
-  "fetchedAtIso": "2026-12-26T04:50:55.175Z",
+  "fetchedAtIso": "2026-12-26T11:28:30.565Z",
   "articleCount": 60,
   "historyCount": 60,
   "sourceMode": "static-json",
@@ -12,8 +12,8 @@
       "name": "Google News — India Air Quality",
       "format": "rss",
       "fetched": 6,
-      "added": 4,
-      "duplicatesSkipped": 2,
+      "added": 1,
+      "duplicatesSkipped": 5,
       "status": "ok"
     },
     {
@@ -21,8 +21,8 @@
       "name": "The Hindu — Energy & Environment",
       "format": "rss",
       "fetched": 4,
-      "added": 1,
-      "duplicatesSkipped": 1,
+      "added": 0,
+      "duplicatesSkipped": 2,
       "status": "ok"
     },
     {
@@ -55,6 +55,32 @@
   ],
   "articles": [
     {
+      "id": "title:delhi recorded 2 43 lakh cases of acute respiratory illness in last three years j p nadda",
+      "title": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda - Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRzdRN0w5U1c0MURTU2wzMXhBZXhpZ2I4N1FkOG9IelhXbzBlaXktSmYzZFFoTFBDY0xrcUNmcFk0NnVpaG4wdTR6YTgxc3Z2YUxKX0UzZ0htTjBNOGpjSzgydElnUklWclRRaE1NNDJMaTc0T2pVQm1DbllhVGh0Zk1RWmFlUFR0NVk0NzBqRzM0M1JFYzFETnJwUWJuSkRaS3VJajNRQTk2Vlk4ck9CQkV3dENZSHk5R01STEtZbm90SUlEbkpfWUZmcTdSU2ZPdU1FNnRKLTBFN1E?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 06:19:37 GMT",
+      "source": "Deccan Herald",
+      "feedId": "google-news-india-aqi",
+      "feedFormat": "rss",
+      "topic": "Air Quality",
+      "description": "Delhi recorded 2.43 lakh cases of acute respiratory illness in last three years: J P Nadda Deccan Herald",
+      "collectedAtIso": "2026-12-26T11:28:31.318Z",
+      "lastSeenAtIso": "2026-12-26T11:28:30.565Z",
+      "contentHash": "cb6f7d33536bed2f",
+      "summary": "According to J P Nadda, Delhi recorded 2.43 lakh cases of acute respiratory illness over the last three years. This figure was reported by the Deccan Herald.",
+      "summarySource": "gemini",
+      "readingLevels": {
+        "simple": "J P Nadda said that Delhi had 2.43 lakh cases of acute respiratory illness in the last three years. These are sicknesses that affect breathing.",
+        "intermediate": "Deccan Herald reports that J P Nadda stated Delhi recorded 2.43 lakh cases of acute respiratory illness over the past three years. Acute respiratory illness refers to sudden infections or conditions that affect the airways and lungs, making it harder to breathe.",
+        "advanced": "As reported by the Deccan Herald, J P Nadda stated that Delhi recorded 2.43 lakh cases of acute respiratory illness over the preceding three-year period. Acute respiratory illness encompasses sudden-onset conditions affecting the respiratory tract. The provided source text reports this cumulative case count without specifying further epidemiological breakdowns, causative factors, or annual distributions."
+      },
+      "readingLevelsSource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-26T11:30:13.242Z"
+    },
+    {
       "id": "title:delhi air very poor as aqi tops 400 at many stations rain likely today",
       "title": "Delhi air 'very poor' as AQI tops 400 at many stations; rain likely today - Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLV9QaFdqMXF0b19QWlhzNFMtRkhJWk9UY1VMMldOaTgyLUNqVHVsZTUyTFhsNGZYYXpicld4TnpvbTJMamE3Q0Vqak5PSFFjUzA1dldzWnRjZVdqRjdEampfc0E0cHZiTE01NUNxOXRXeFdpX0MyTXZjSUMwYlZRVW14bmJMeDNvTzNVTUNaNDdYVEZrQXk5VndzU3RQQTR1SzR2QktvaFZocFg1M0phSG8xYUJ4YTN2aEc3OXFIaGVnOTE2NnpFR2UxN1ZXVFFf0gHWAUFVX3lxTE5ZMnlzUjVsMS11alUwTGFTak1DaXY0UzRZODI4Skc0Z1JxSTQtTEI5d2V0VHNtR2dGRTdzYzM4S2tvbkJKQzRXb2RCR2Y1YnBlS1Nvbk5JaEZKbEVxVF94VV8xbmp4MmZSNXhoZmRWdVhiY2RGT3RINlAwY1Y3TjBGNGJTR0RiYXBoTVJNMXM4SHJ3RWRtdDg1NktPa1ZSVTlFM21HV0lKQXk3Y2p5bGpoczZNNjlxSjlkYnhLVEt2TFotVmVSYzVCZi1Tam5YNk41bk5sUnc?oc=5",
@@ -65,7 +91,7 @@
       "topic": "Air Quality",
       "description": "Delhi air 'very poor' as AQI tops 400 at many stations; rain likely today Business Standard",
       "collectedAtIso": "2026-12-26T04:50:55.712Z",
-      "lastSeenAtIso": "2026-12-26T04:50:55.175Z",
+      "lastSeenAtIso": "2026-12-26T11:28:30.565Z",
       "contentHash": "627bfa79a61ded4a",
       "summary": "According to Business Standard on December 26, 2026, Delhi's air quality is rated 'very poor' as the Air Quality Index (AQI) exceeded 400 at many monitoring stations. The report also indicates that rain is likely today in the area.",
       "summarySource": "gemini",
@@ -114,14 +140,23 @@
       "topic": "Air Quality",
       "description": "Delhi AQI Today: AQI Dips to 317, But Danger Still Lurks Across Capital Dynamite News",
       "collectedAtIso": "2026-12-26T04:50:55.712Z",
-      "lastSeenAtIso": "2026-12-26T04:50:55.175Z",
+      "lastSeenAtIso": "2026-12-26T11:28:30.565Z",
       "contentHash": "3a8e382b3047c934",
-      "summary": "Delhi AQI Today: AQI Dips to 317, But Danger Still Lurks Across Capital Dynamite News",
-      "summarySource": "original",
-      "readingLevelsSource": "unavailable",
-      "verificationStatus": "not_checked",
-      "needsVerification": false,
-      "verificationNotes": []
+      "summary": "According to Dynamite News on December 26, 2026, Delhi's Air Quality Index (AQI) dipped to 317. Despite this drop, the report states that danger still lurks across the capital.",
+      "summarySource": "gemini",
+      "readingLevelsSource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified proper noun(s): Delhi's.",
+        "Intermediate level mentions unverified name(s): Delhi's."
+      ],
+      "readingLevels": {
+        "simple": "Delhi's air quality number dropped to 317. A report from Dynamite News says there is still danger in the city. The news was shared on December 26, 2026.",
+        "intermediate": "Dynamite News reported on December 26, 2026, that Delhi's Air Quality Index (AQI)—a measure of how polluted the air is—dipped to 317. However, the report notes that danger still remains across the capital despite this decrease.",
+        "advanced": "On December 26, 2026, Dynamite News reported that the Air Quality Index (AQI) in Delhi dipped to a level of 317. While the report notes a decrease in the AQI value, it explicitly states that danger still lurks across the capital. No additional pollutant measurements, causes, or specific locations within the capital were provided in the source text."
+      },
+      "summarizedAtIso": "2026-12-26T11:31:59.216Z"
     },
     {
       "id": "title:mumbai air pollution bmc issues 800 notices but aqi remains above 100 mid day",
@@ -134,14 +169,20 @@
       "topic": "Air Quality",
       "description": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 Mid-Day",
       "collectedAtIso": "2026-12-26T04:50:55.712Z",
-      "lastSeenAtIso": "2026-12-26T04:50:55.175Z",
+      "lastSeenAtIso": "2026-12-26T11:28:30.565Z",
       "contentHash": "dd64e06a47ea2d2c",
-      "summary": "Mumbai air pollution: BMC issues 800 notices, but AQI remains above 100 Mid-Day",
-      "summarySource": "original",
-      "readingLevelsSource": "unavailable",
-      "verificationStatus": "not_checked",
+      "summary": "The BMC has issued 800 notices in response to air pollution in Mumbai. Despite these actions, the city's Air Quality Index (AQI) remains above 100.",
+      "summarySource": "gemini",
+      "readingLevelsSource": "gemini",
+      "verificationStatus": "supported",
       "needsVerification": false,
-      "verificationNotes": []
+      "verificationNotes": [],
+      "readingLevels": {
+        "simple": "Mumbai has air pollution. The BMC sent out 800 notices to try to help. Even with these notices, the air quality score is still above 100.",
+        "intermediate": "In response to air pollution in Mumbai, the BMC has issued 800 notices. However, the city's AQI, which stands for Air Quality Index and measures how clean or polluted the air is, remains above 100.",
+        "advanced": "Addressing air pollution in Mumbai, the BMC has issued 800 notices, as reported by Mid-Day on December 26, 2026. Despite this administrative action, the city's Air Quality Index (AQI) persists above 100. The provided report does not specify the exact pollutant levels, the recipients of the notices, or the specific reasons for the continued AQI reading."
+      },
+      "summarizedAtIso": "2026-12-26T11:30:40.099Z"
     },
     {
       "id": "title:static for days near zero logically impossible researcher flags anomalies in delhi air pollution data",
@@ -154,7 +195,7 @@
       "topic": "Air Quality",
       "description": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data TheWire.in",
       "collectedAtIso": "2026-12-25T19:35:56.044Z",
-      "lastSeenAtIso": "2026-12-26T04:50:55.175Z",
+      "lastSeenAtIso": "2026-12-26T11:28:30.565Z",
       "contentHash": "5c106db5930d9ca8",
       "summary": "A researcher has flagged anomalies in Delhi air pollution data, according to a report by TheWire.in. The flagged data issues include readings described as static for days, near-zero, and logically impossible.",
       "summarySource": "gemini",
@@ -184,7 +225,7 @@
       "topic": "Air Quality",
       "description": "Not enough BMC hands to monitor AQI Mumbai Mirror",
       "collectedAtIso": "2026-12-25T23:43:44.674Z",
-      "lastSeenAtIso": "2026-12-26T04:50:55.175Z",
+      "lastSeenAtIso": "2026-12-26T11:28:30.565Z",
       "contentHash": "a9b92b7cbff7a0dc",
       "summary": "Mumbai Mirror reports that there are not enough BMC hands to monitor the Air Quality Index (AQI). The article does not provide additional details, numbers, or causes for this staffing shortage.",
       "summarySource": "gemini",
@@ -210,7 +251,7 @@
       "topic": "Science Research",
       "description": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.",
       "collectedAtIso": "2026-12-25T13:10:55.291Z",
-      "lastSeenAtIso": "2026-12-26T04:50:55.175Z",
+      "lastSeenAtIso": "2026-12-26T11:28:30.565Z",
       "contentHash": "f23f82476483ee4b",
       "summary": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.",
       "summarySource": "original",
@@ -230,7 +271,7 @@
       "topic": "Science Research",
       "description": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions across the country.",
       "collectedAtIso": "2026-12-25T13:10:55.291Z",
-      "lastSeenAtIso": "2026-12-26T04:50:55.175Z",
+      "lastSeenAtIso": "2026-12-26T11:28:30.565Z",
       "contentHash": "07aeb1af6782bf82",
       "summary": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions across the country.",
       "summarySource": "original",
@@ -250,14 +291,25 @@
       "topic": "Environment & Climate",
       "description": "While the the term El Niño loosely translates to ‘little boy or the Christ child’ in Spanish, the weather phenomenon is anything but, and is responsible for some of the world’s harshest weather events",
       "collectedAtIso": "2026-12-26T04:50:55.807Z",
-      "lastSeenAtIso": "2026-12-26T04:50:55.175Z",
+      "lastSeenAtIso": "2026-12-26T11:28:30.565Z",
       "contentHash": "82398198255e8100",
-      "summary": "While the the term El Niño loosely translates to ‘little boy or the Christ child’ in Spanish, the weather phenomenon is anything but, and is responsible for some of the world’s harshest weather events",
-      "summarySource": "original",
-      "readingLevelsSource": "unavailable",
-      "verificationStatus": "not_checked",
-      "needsVerification": false,
-      "verificationNotes": []
+      "summary": "The warming of the Pacific Ocean during El Niño 2026 triggered climate disruptions across the world. Although the Spanish term loosely translates to 'little boy or the Christ child,' the weather phenomenon causes some of the world's harshest weather events.",
+      "summarySource": "gemini",
+      "readingLevelsSource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified proper noun(s): Ocean.",
+        "Simple level mentions unverified name(s): Ocean.",
+        "Intermediate level mentions unverified name(s): Ocean, Despite.",
+        "Advanced level mentions unverified name(s): Ocean."
+      ],
+      "readingLevels": {
+        "simple": "El Niño 2026 made the Pacific Ocean warmer. This caused bad weather and climate problems around the world. The name El Niño means 'little boy' or 'the Christ child' in Spanish. Even though the name sounds gentle, it brings some of the harshest weather on Earth.",
+        "intermediate": "El Niño 2026 refers to a warming of the Pacific Ocean that triggered widespread climate disruptions globally. El Niño is a weather phenomenon whose name loosely translates from Spanish to 'little boy or the Christ child.' Despite this gentle name, it is responsible for some of the world's harshest weather events.",
+        "advanced": "El Niño 2026 represents a warming phase of the Pacific Ocean associated with global climate disruptions. While the term El Niño loosely translates from Spanish to 'little boy or the Christ child,' the provided report notes that this weather phenomenon is responsible for some of the world's harshest weather events. No specific regional measurements, duration data, or temperature anomalies are detailed in the excerpt."
+      },
+      "summarizedAtIso": "2026-12-26T11:34:37.558Z"
     },
     {
       "id": "title:delhi s pollution tracking network raises questions as monitors report identical readings for days near",
@@ -322,7 +374,7 @@
       "topic": "Environment & Climate",
       "description": "No description provided by the feed.",
       "collectedAtIso": "2026-12-25T13:10:54.886Z",
-      "lastSeenAtIso": "2026-12-26T04:50:55.175Z",
+      "lastSeenAtIso": "2026-12-26T11:28:30.565Z",
       "contentHash": "ff965b0a8f3ccab1",
       "summary": "The Hindu published a Green Humour feature by Rohan Chakravarty titled 'New species discovered in India in 2026' on December 25, 2026. No additional article text or description was provided by the feed.",
       "summarySource": "gemini",
@@ -1456,32 +1508,6 @@
       "verificationStatus": "not_checked",
       "needsVerification": false,
       "verificationNotes": []
-    },
-    {
-      "id": "title:video indoor air pollution is the air inside your home more toxic than outside",
-      "title": "Video | Indoor Air Pollution: Is The Air Inside Your Home More Toxic Than Outside? - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaHYwUm8zMm00NzVhY0N5S2pycll3Wk9sanNndE5xRzZiOGFQajV4NmxzcEwzLTRaTjM0MVVSTU1IRXlaclROdlh0eW1DUERlX2d3ZFVja1lFQmdoaTJHT3JBaUFBVzVMOGVPNGJESEtJanljVjVUN2VOQTFleFc3RmtNZDUwTUdRamlsTG9NWFQtaTVocHdlbzVpZXRENzZXRk1UR3JIVEZxeGs?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 06:42:27 GMT",
-      "source": "NDTV",
-      "feedId": "google-news-india-aqi",
-      "feedFormat": "rss",
-      "topic": "Air Quality",
-      "description": "Video | Indoor Air Pollution: Is The Air Inside Your Home More Toxic Than Outside? NDTV",
-      "collectedAtIso": "2026-12-22T11:03:05.116Z",
-      "lastSeenAtIso": "2026-12-22T11:03:04.603Z",
-      "contentHash": "44f96ced008b59ab",
-      "summary": "NDTV published a video titled \"Indoor Air Pollution: Is The Air Inside Your Home More Toxic Than Outside?\" on December 22, 2026. The provided source text contains only this headline and does not include further details, data, or findings.",
-      "summarySource": "gemini",
-      "readingLevels": {
-        "simple": "NDTV shared a video about indoor air pollution. The video asks if the air inside a home is more toxic than the air outside. The report does not give any more facts.",
-        "intermediate": "On December 22, 2026, NDTV released a video addressing indoor air pollution, which refers to harmful air quality inside buildings such as homes. The headline questions whether indoor air is more toxic than outdoor air. Because only the headline is provided, no specific measurements, causes, or conclusions are included in the source text.",
-        "advanced": "NDTV published a video segment on December 22, 2026, focused on the topic of indoor air pollution under the headline \"Indoor Air Pollution: Is The Air Inside Your Home More Toxic Than Outside?\" The source material frames a comparative inquiry regarding the relative toxicity of indoor versus outdoor air environments. However, the provided text is limited strictly to the headline and metadata, offering no quantitative measurements, pollutant identifications, or empirical findings to report."
-      },
-      "readingLevelsSource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-22T11:03:50.443Z"
     }
   ]
 }
