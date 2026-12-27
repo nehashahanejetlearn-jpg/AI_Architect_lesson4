@@ -2,7 +2,7 @@
   "feedUrl": "https://news.google.com/rss/search?q=(Delhi+OR+Mumbai+OR+Chennai+OR+Kerala)+air+pollution+OR+AQI&hl=en-IN&gl=IN&ceid=IN:en",
   "feedName": "VayuScope Multi-Source Environmental & Science Feeds",
   "feedWebsiteUrl": "https://news.google.com/",
-  "fetchedAtIso": "2026-12-27T01:13:49.459Z",
+  "fetchedAtIso": "2026-12-27T08:19:13.118Z",
   "articleCount": 60,
   "historyCount": 60,
   "sourceMode": "static-json",
@@ -12,8 +12,8 @@
       "name": "Google News — India Air Quality",
       "format": "rss",
       "fetched": 6,
-      "added": 0,
-      "duplicatesSkipped": 6,
+      "added": 2,
+      "duplicatesSkipped": 4,
       "status": "ok"
     },
     {
@@ -55,6 +55,89 @@
   ],
   "articles": [
     {
+      "id": "title:delhi records very poor quality with 312 aqi",
+      "title": "Delhi records ‘very poor’ quality with 312 AQI - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkpzOGlZc0E3b01oNGxvUmVHQWFOeUQ2dV9nb1NBdkx5YndHWU8zSC05QmtPeE5TakVaa1FxZWZKWHc5TnBtZERlLUF0emhaOU5HUE1CR19wZWJONjM4YnVqckFtTlp0UnZSZDgwT2VwaTNXOURqSHg5NC1TbzJvbGI4SjFqNi03bWN2QmRPU0xYSlpZeWphTVFUd19XRl9TUW44MEZEcVFwWjTSAbIBQVVfeXFMTjhuN0VsdGRVVF9zME9FcTBUQnV1aHI4UzBmVGNCbmFCbVZIbkxqOFZHUzBSWGxLYXR0TmFJNFpyMVBDSFkyaDkyUzNCakRVWHFqNXhOSmlmZGZxSnFrODRBZTlIWWpzbGR3elNNZy1pZ2ZXRVBUeF9OMnJiSXZRaHlLeHJwQVpSUjVrUDlhdGpsckNqRU9OeW5sQ2xsRHNPYmZrTXN5Y0x4QUg1VzllUGJFUQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 05:51:17 GMT",
+      "source": "The Hindu",
+      "feedId": "google-news-india-aqi",
+      "feedFormat": "rss",
+      "topic": "Air Quality",
+      "description": "Delhi records ‘very poor’ quality with 312 AQI The Hindu",
+      "collectedAtIso": "2026-12-27T08:19:13.650Z",
+      "lastSeenAtIso": "2026-12-27T08:19:13.118Z",
+      "contentHash": "40783c6e07c28ce3",
+      "summary": "According to The Hindu, Delhi recorded 'very poor' air quality. The reported Air Quality Index (AQI) reading was 312.",
+      "summarySource": "gemini",
+      "readingLevels": {
+        "simple": "The air in Delhi was very poor. The air score, called AQI, was 312. This news was reported by The Hindu.",
+        "intermediate": "Delhi experienced 'very poor' air quality, according to a report by The Hindu. The city recorded an Air Quality Index (AQI) of 312. The AQI is a standard measure used to report how clean or polluted the air is.",
+        "advanced": "As reported by The Hindu, Delhi recorded an Air Quality Index (AQI) measurement of 312. Based on this reported reading, the air quality was categorized as 'very poor'. No additional pollutant concentrations, meteorological factors, or source data were provided in the report."
+      },
+      "readingLevelsSource": "gemini",
+      "verificationStatus": "supported",
+      "needsVerification": false,
+      "verificationNotes": [],
+      "summarizedAtIso": "2026-12-27T08:33:48.287Z"
+    },
+    {
+      "id": "title:the illusion of pollution control why delhi s clean air strategy needs a reset",
+      "title": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset - orfonline.org",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZGWXdFTmN2NHdCNW9kVGNKTGhsVy12Uy1wVGt2UV9GYThwRVJBNENBRFBuZThfMEY1b0NxT2ViRkExSS0xNVFZeWtxTDBmTVdDQm96MjBHSEJwVlRyNHJFbTFmWWNDLWdUdUJaeERFYmhPUHpPTGdjNHRPaENadE1TZ2RjS191cGhfNXctQV9yajBndWc4V2NESVpiZ1BmS1BfdGsxRjBQcTV0T0tkQTRiUQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 05:33:05 GMT",
+      "source": "orfonline.org",
+      "feedId": "google-news-india-aqi",
+      "feedFormat": "rss",
+      "topic": "Air Quality",
+      "description": "The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset orfonline.org",
+      "collectedAtIso": "2026-12-23T12:09:52.721Z",
+      "lastSeenAtIso": "2026-12-27T08:19:13.118Z",
+      "contentHash": "cc1a968ded4767f6",
+      "summary": "An article published by orfonline.org on December 27, 2026, argues that Delhi's clean air strategy needs a reset. The headline describes the current approach as 'the illusion of pollution control,' though no further details are provided in the source text.",
+      "summarySource": "gemini",
+      "readingLevels": {
+        "simple": "An article from orfonline.org talks about air quality in Delhi. It says that Delhi needs to change its plan for clean air. The article calls the current plan an illusion. It was published on December 27, 2026.",
+        "intermediate": "Published by orfonline.org on December 27, 2026, this article focuses on the topic of air quality in Delhi. The headline suggests that current 'pollution control'—which refers to measures taken to reduce harmful substances in the air—is only an illusion and that the city's clean air strategy needs a reset. No specific measurements, policies, or detailed findings are included in the provided text.",
+        "advanced": "A report published by orfonline.org on December 27, 2026, addresses air quality management under the headline 'The Illusion of Pollution Control: Why Delhi’s Clean Air Strategy Needs A Reset.' The title frames Delhi's existing pollution control framework as ineffective and advocates for a strategic reset. Because only the headline and publication metadata are provided in the source text, no empirical data, pollutant metrics, or specific policy critiques can be reported."
+      },
+      "readingLevelsSource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Unverified proper noun(s): Delhi's.",
+        "Advanced level mentions unverified name(s): Delhi's."
+      ],
+      "summarizedAtIso": "2026-12-27T08:27:23.240Z"
+    },
+    {
+      "id": "title:delhi wakes up to thick smog as aqi stands at 312 in very poor category",
+      "title": "Delhi wakes up to thick smog as AQI stands at 312 in 'very poor' category - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVGp4MjZuTXRVWk5vQjNwWllmeEhNbjZlUWYyV0xPYTZHbm9uOE1wRHN2a3BoTWV2eVdqb0xic2luWGlkZDVtY3RBdlRoaVVHRUUyOHBkcUxTMHdDWFpJbmRZQlFkVUJXS05IVHppb3NDZGVlR0NZWFUzbUVUanAxdjVnemI4M0xFZE1rWmFCZkVlUTJuMmE2WGtSSGxRUUxlcWQ5cXlwUFQxSlM3V2tjZE1vdHpsdnlOMmtvT3VhdnQ5Mlcwbm90TXZfbV9LR21KS0HSAdcBQVVfeXFMTmJXc0lJbnJxeGk4b294ZlI3WENIcDV3LV9PVWNlVWhWZzAwREVUSHRUeE9scGhJLXEyMWxVMjVvNjM1LXRva1hvTkRNcXNhMm9FVzZYTXZWVlJfVGJZMHRLWHBrUlhrOV85NnZsenNBVENzVm5vYVp3NFFvX3VtdXpnSGJhczhRdy05NUpKOFlXVlMydmRYeWhkaEwzTFJOZ2g0Xzc1NzFuTU1CdmFBV2s0N3lhR0NfYWF6ZUxkY1RubEJwV2c4dThCZExZRnR3Tmt1UTNMdFU?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 02:44:43 GMT",
+      "source": "Business Standard",
+      "feedId": "google-news-india-aqi",
+      "feedFormat": "rss",
+      "topic": "Air Quality",
+      "description": "Delhi wakes up to thick smog as AQI stands at 312 in 'very poor' category Business Standard",
+      "collectedAtIso": "2026-12-27T08:19:13.650Z",
+      "lastSeenAtIso": "2026-12-27T08:19:13.118Z",
+      "contentHash": "976e13680998e691",
+      "summary": "Delhi experienced thick smog in the morning, according to a report by Business Standard. The city's Air Quality Index (AQI) was recorded at 312, placing it in the 'very poor' category.",
+      "summarySource": "gemini",
+      "readingLevels": {
+        "simple": "Delhi woke up to thick smog. The air quality number was 312. This means the air is in the 'very poor' group. Business Standard shared this news.",
+        "intermediate": "Business Standard reported that Delhi woke up to thick smog, a type of air pollution that reduces visibility. The city's Air Quality Index (AQI), which is a scale used to measure how clean or polluted the air is, stood at 312. A reading of 312 places Delhi's air quality in the 'very poor' category.",
+        "advanced": "According to a Business Standard report published on December 27, 2026, Delhi woke up to thick smog. Meteorological and air quality observations placed the city's Air Quality Index (AQI) at 312. Within standard air quality classification frameworks referenced in the report, an AQI reading of 312 falls into the 'very poor' category. No additional pollutant breakdowns or specific contributing sources were detailed in the provided text."
+      },
+      "readingLevelsSource": "gemini",
+      "verificationStatus": "needs_review",
+      "needsVerification": true,
+      "verificationNotes": [
+        "Intermediate level mentions unverified name(s): Delhi's."
+      ],
+      "summarizedAtIso": "2026-12-27T08:29:41.664Z"
+    },
+    {
       "id": "title:el ni o linked flooding landslides kill 17 in ecuador",
       "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
       "link": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
@@ -65,7 +148,7 @@
       "topic": "Science Research",
       "description": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
       "collectedAtIso": "2026-12-26T21:27:55.668Z",
-      "lastSeenAtIso": "2026-12-27T01:13:49.459Z",
+      "lastSeenAtIso": "2026-12-27T08:19:13.118Z",
       "contentHash": "6ebabcb270fc92e9",
       "summary": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
       "summarySource": "original",
@@ -111,7 +194,7 @@
       "topic": "Air Quality",
       "description": "Environment Minister reviews measures to mitigate air pollution in Delhi-NCR News On AIR",
       "collectedAtIso": "2026-12-26T17:25:20.757Z",
-      "lastSeenAtIso": "2026-12-27T01:13:49.459Z",
+      "lastSeenAtIso": "2026-12-27T08:19:13.118Z",
       "contentHash": "6a047a0c72f43e61",
       "summary": "The Environment Minister reviewed measures aimed at mitigating air pollution in the Delhi-NCR region. This update was reported by News On AIR on December 26, 2026.",
       "summarySource": "gemini",
@@ -267,7 +350,7 @@
       "topic": "Air Quality",
       "description": "Static For Days, Near-Zero, Logically Impossible: Researcher Flags Anomalies in Delhi Air Pollution Data TheWire.in",
       "collectedAtIso": "2026-12-25T19:35:56.044Z",
-      "lastSeenAtIso": "2026-12-27T01:13:49.459Z",
+      "lastSeenAtIso": "2026-12-27T08:19:13.118Z",
       "contentHash": "5c106db5930d9ca8",
       "summary": "A researcher has flagged anomalies in Delhi air pollution data, according to a report by TheWire.in. The flagged data issues include readings described as static for days, near-zero, and logically impossible.",
       "summarySource": "gemini",
@@ -297,7 +380,7 @@
       "topic": "Air Quality",
       "description": "Not enough BMC hands to monitor AQI Mumbai Mirror",
       "collectedAtIso": "2026-12-25T23:43:44.674Z",
-      "lastSeenAtIso": "2026-12-27T01:13:49.459Z",
+      "lastSeenAtIso": "2026-12-27T08:19:13.118Z",
       "contentHash": "a9b92b7cbff7a0dc",
       "summary": "Mumbai Mirror reports that there are not enough BMC hands to monitor the Air Quality Index (AQI). The article does not provide additional details, numbers, or causes for this staffing shortage.",
       "summarySource": "gemini",
@@ -323,7 +406,7 @@
       "topic": "Science Research",
       "description": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.",
       "collectedAtIso": "2026-12-25T13:10:55.291Z",
-      "lastSeenAtIso": "2026-12-27T01:13:49.459Z",
+      "lastSeenAtIso": "2026-12-27T08:19:13.118Z",
       "contentHash": "f23f82476483ee4b",
       "summary": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.",
       "summarySource": "original",
@@ -363,7 +446,7 @@
       "topic": "Environment & Climate",
       "description": "While the the term El Niño loosely translates to ‘little boy or the Christ child’ in Spanish, the weather phenomenon is anything but, and is responsible for some of the world’s harshest weather events",
       "collectedAtIso": "2026-12-26T04:50:55.807Z",
-      "lastSeenAtIso": "2026-12-27T01:13:49.459Z",
+      "lastSeenAtIso": "2026-12-27T08:19:13.118Z",
       "contentHash": "82398198255e8100",
       "summary": "The warming of the Pacific Ocean during El Niño 2026 triggered climate disruptions across the world. Although the Spanish term loosely translates to 'little boy or the Christ child,' the weather phenomenon causes some of the world's harshest weather events.",
       "summarySource": "gemini",
@@ -1119,36 +1202,6 @@
       "verificationNotes": []
     },
     {
-      "id": "title:the illusion of pollution control why delhi s clean air strategy needs a reset",
-      "title": "The illusion of pollution control: Why Delhi’s clean air strategy needs a reset - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVnN4OG8wNVVMNUpWTThRYXNMU0R5ekFyY3RPYkhUSTMxVld2c0RBcXprZWZtZDRpdEp0YkhVa1lVM0dVWmgtSmZHZEJXTzVYQVU0aUYtNVlScVhTZU53NFduS2hTMXZpZ0pKdFVzYV9FMVFCNDdFWmNjWC1Wd3RwZ0JONGkzejBGcHJpREtpMjZPY0FscVQxNkNFVF9rUWk0YmRHRmVJNGVtLW9CT1hKRjlFVDFSb2Vm0gG-AUFVX3lxTFBwOWNsa2M0VmpaT3lkSXdtb0ZwVUV4VU9Zdm9aUnU0d3g5a0VsTVBTNnBNaU1OWTJhaUlLaVhzWnFKa0ZSa05GbG1CSGZsWkVfeDd6ME4xYXBFX0czMjZoYkZSc2hObEZVMUxkZ2NIa3ZjbV9yc3BtaEUxb2VaT3A1bEkyUGNfTGs2Y05rWWtDTmlsc0lqbkRlM0hfUV9UaHI1bVJxUXNmZ0VEZmZTWnNxQmh2NkFkY202ZVBzaWc?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 06:47:07 GMT",
-      "source": "Livemint",
-      "feedId": "google-news-india-aqi",
-      "feedFormat": "rss",
-      "topic": "Air Quality",
-      "description": "The illusion of pollution control: Why Delhi’s clean air strategy needs a reset Livemint",
-      "collectedAtIso": "2026-12-23T12:09:52.721Z",
-      "lastSeenAtIso": "2026-12-23T19:28:50.577Z",
-      "contentHash": "918bd5da12d959d9",
-      "summary": "A report published by Livemint on December 23, 2026, discusses what it describes as the illusion of pollution control in Delhi. It states that Delhi's clean air strategy needs a reset.",
-      "summarySource": "gemini",
-      "readingLevels": {
-        "simple": "Livemint shared a news report on December 23, 2026. The report says pollution control in Delhi is an illusion. It states that Delhi needs to reset its plan for clean air.",
-        "intermediate": "An article published by Livemint on December 23, 2026, focuses on air quality in Delhi. The report refers to current pollution control efforts as an illusion. It states that Delhi's clean air strategy—its plan for managing and improving air quality—needs a reset.",
-        "advanced": "Published on December 23, 2026, by Livemint, this air quality report examines Delhi's approach to pollution control. The source characterizes current pollution control efforts as an illusion. It concludes that Delhi's clean air strategy requires a reset, though the provided excerpt does not include specific measurements, causes, or policy details."
-      },
-      "readingLevelsSource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified proper noun(s): Delhi's.",
-        "Intermediate level mentions unverified name(s): Delhi's.",
-        "Advanced level mentions unverified name(s): Delhi's."
-      ],
-      "summarizedAtIso": "2026-12-23T12:11:27.526Z"
-    },
-    {
       "id": "title:delhi pollution worsens as aqi crosses 400 mark air turns severely toxic",
       "title": "Delhi pollution worsens as AQI crosses 400 mark, air turns severely toxic - India Today",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdDVNcnVvWXFEYUt5eDhkSERvMGxJa1N1SkkwdWtXRGVUTi1ITmFlUFJFWE1oSURFQmFsUXpSb1loOVNMTlRIVk9hUjExNXVQei11UWpQZV9takhoMzUtMVlDdXNzeFFCUXNjVk5Ub1pvcU1FT1k2NnVibXNKc0R6Z3BqUGRtTG5FY0lnV1BzNVB1aUlMNW80MjZhUThfOFRfRDZOZ2FhTVA0YWhNR2xlZEZBX1VVdVN6cXhabg?oc=5",
@@ -1460,60 +1513,6 @@
         "advanced": "A coral survey involving divers from Kutch to the Andamans is underway during a record-breaking El Niño event. Forecasts indicate that climate change will drive a fifth global mass coral bleaching event spanning December 2026 to May 2027. Although multiple regions globally are already confronting the consequences of this El Niño, Indian waters are just beginning to experience its onset."
       },
       "summarizedAtIso": "2026-12-23T19:36:39.301Z"
-    },
-    {
-      "id": "title:delhi pollution news is leaving delhi answer to worsening pollution expert on pollution crisis",
-      "title": "Delhi Pollution News | Is Leaving Delhi Answer To Worsening Pollution? Expert On Pollution Crisis - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOYlg4NFBnZG9kMG1POFZkVGxaUjJqRlRRU0JfZ2pSZUFSeUpSZDJfclVJY0FMMVhTQ3R3UVFSaWV6dlhRanVxVXRnZTZkWmNtOVhISjZYLVFURjdBTmNYNFZEQjVVY2hqRE5kY2pKbUYzU1E3MDZSbFZtaVRfZW1zQVQ5ckgzR05MQ2RsMjRialRuMFdaYTV2NlVjS1lOWVRwblNxVjRzRTBQVl9lejg0VThIb21XeXd4SUJjR0FuQmotSWJFT3c4Q3lyWi1uekhrc3hBaU1yN1VTSkFqQzVXbkR0d2dxazlWSFQxXzVoek9PemdXMnlmLUNneEpWU1FJWjdPQm03VU5hS01sVThWQnpuM3NuQQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 13:43:26 GMT",
-      "source": "NDTV",
-      "feedId": "google-news-india-aqi",
-      "feedFormat": "rss",
-      "topic": "Air Quality",
-      "description": "Delhi Pollution News | Is Leaving Delhi Answer To Worsening Pollution? Expert On Pollution Crisis NDTV",
-      "collectedAtIso": "2026-12-22T18:38:15.510Z",
-      "lastSeenAtIso": "2026-12-22T23:41:27.773Z",
-      "contentHash": "aba9bbe960e65d8e",
-      "summary": "NDTV published a report addressing Delhi's worsening pollution crisis on December 22, 2026. The report features an expert discussing whether leaving Delhi is the answer to the air quality issue.",
-      "summarySource": "gemini",
-      "readingLevels": {
-        "simple": "NDTV shared news about dirty air in Delhi on December 22, 2026. The pollution is getting worse. An expert talks about whether people should leave the city because of it.",
-        "intermediate": "On December 22, 2026, NDTV reported on the worsening pollution crisis in Delhi. Air pollution refers to harmful substances in the air that can lower air quality. The article features an expert addressing the question of whether relocating from Delhi is a solution to the problem.",
-        "advanced": "A report published by NDTV on December 22, 2026, examines the worsening pollution crisis in Delhi under the topic of air quality. The provided source text highlights an expert discussion focused on evaluating whether leaving the city is an answer to the deteriorating environmental conditions. No specific pollutant measurements, causes, or expert conclusions are included in the available excerpt."
-      },
-      "readingLevelsSource": "gemini",
-      "verificationStatus": "needs_review",
-      "needsVerification": true,
-      "verificationNotes": [
-        "Unverified proper noun(s): Delhi's."
-      ],
-      "summarizedAtIso": "2026-12-22T18:38:27.245Z"
-    },
-    {
-      "id": "title:caqm discusses measures to curb air pollution in delhi ncr",
-      "title": "CAQM discusses measures to curb air pollution in Delhi-NCR - ThePrint",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0JLaWhNVEN0YTJPc1B5VUFzOFpyM0xfZzIzaWZfN2F4eS1hOGdSZkM4R0pWT2xTZ0tzWjhCVnl6dXZPNkp3WWIzNGJ3N09mYnBLVE1VLXBhS3VZRU5GWWZWSEtwaDcydlFYOXgxZ1NGQm5oaFZQenE5X2VqeWE0X2FNUF9iMk5EeEtoLU50SHgtVzRjdGVmLdIBngFBVV95cUxPd1d5ZmRiWHZvWmg3Y01ORFhJZ0p3enJpY25mc2QwMzRjdmY5OVkzaldCNVl6SlVqWklnZUUzZlpfd1JHWWV3MmZjVDBkTWx0VE5NODdfakhyRnQtRkRwVFE0RHVIby1RLUZYMEJPYmtHYTRoQkpnRnJKWUVzRngyTGNpcXhNcG0yTzlnd1ZRWnMtc2Y3Mmt1YkhCN1J2UQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 12:47:03 GMT",
-      "source": "ThePrint",
-      "feedId": "google-news-india-aqi",
-      "feedFormat": "rss",
-      "topic": "Air Quality",
-      "description": "CAQM discusses measures to curb air pollution in Delhi-NCR ThePrint",
-      "collectedAtIso": "2026-12-22T18:38:15.510Z",
-      "lastSeenAtIso": "2026-12-22T23:41:27.773Z",
-      "contentHash": "d8fb88129e157719",
-      "summary": "The CAQM discussed measures to curb air pollution in Delhi-NCR. This report was published by ThePrint on December 22, 2026.",
-      "summarySource": "gemini",
-      "readingLevels": {
-        "simple": "CAQM talked about ways to stop air pollution in Delhi-NCR. ThePrint shared this news on December 22, 2026.",
-        "intermediate": "The CAQM held discussions focused on measures to reduce air pollution in Delhi-NCR. Air pollution refers to harmful substances in the air that lower air quality. The news was reported by ThePrint on December 22, 2026.",
-        "advanced": "According to a report published by ThePrint on December 22, 2026, the CAQM discussed measures aimed at curbing air pollution in the Delhi-NCR region. The provided source text focuses solely on the occurrence of these discussions regarding air quality management. No specific pollution metrics, policy details, or conclusions were included in the source text."
-      },
-      "readingLevelsSource": "gemini",
-      "verificationStatus": "supported",
-      "needsVerification": false,
-      "verificationNotes": [],
-      "summarizedAtIso": "2026-12-22T18:38:24.693Z"
     }
   ]
 }
